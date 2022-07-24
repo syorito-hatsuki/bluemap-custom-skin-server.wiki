@@ -1,1 +1,1 @@
-Welcome to the bluemap-custom-skin-server wiki!
+Wiki under work. Please checkout <a href="https://github.com/syorito-hatsuki/bluemap-custom-skin-server/blob/master/README.md">README</a>
